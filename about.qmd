@@ -1,9 +1,32 @@
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+# About Me
 
-```{r}
-1 + 1
-```
+Hi! I'm Dhevakash, a student exploring technology, design, and programming.
+
+I enjoy:
+- Building projects
+- Learning machine learning
+- Designing websites
+- Exploring creative tech ideas
+
+---
+
+## 🛠️ Skills
+
+- Python
+- HTML & CSS
+- Quarto
+- GitHub
+- Basic Data Analysis
+
+---
+
+## 🎯 Interests
+
+- Educational game development
+- Music & piano
+- AI and machine learning
+- Web design

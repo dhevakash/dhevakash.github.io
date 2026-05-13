@@ -1,9 +1,48 @@
 ---
-title: "temp_website"
+title: "Home"
 ---
 
-This is a Quarto website.
+# Hi, I'm Dhevakash 👋
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Student • Developer • Creative Thinker
 
-![SIT]("C:\Users\dheva\Documents\SIT\Y1T3\Data Engineering and Visualization\dhevakash.github.io\DSCN1317.JPG"){width=80%}  # Image with caption
+![](images/profile.jpg){width=250px .rounded-image}
+
+Welcome to my website!  
+
+This site was built using **Quarto**, **GitHub Pages**, and a bit of creativity ✨
+
+---
+
+## 🚀 What I Do
+
+::: {.callout-note}
+### 💻 Programming
+Learning Python, web development, and data science.
+:::
+
+::: {.callout-important}
+### 🎮 Game Ideas
+Creating educational game concepts inspired by Asian countries.
+:::
+
+::: {.callout-tip}
+### 🎹 Music
+Interested in piano performance and worship band setups.
+:::
+
+---
+
+## 🌌 Current Goals
+
+- Improve my coding skills
+- Build cool projects
+- Learn machine learning
+- Make better websites
+
+---
+
+## 📫 Contact
+
+- GitHub: `yourgithubusername`
+- Email: `your@email.com`

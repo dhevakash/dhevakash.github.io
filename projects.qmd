@@ -1,0 +1,21 @@
+---
+title: "Projects"
+---
+
+# Projects 🚀
+
+## 🌏 Asia Educational Game
+
+An educational game where players explore rooms themed after Asian countries and learn facts about culture, animals, and geography.
+
+---
+
+## 🎬 Movie Night Poster
+
+Designed cinematic event posters with fun horror-comedy aesthetics.
+
+---
+
+## 📊 Machine Learning Project
+
+Exploring baseline ML models using CRISP-DM methodology.

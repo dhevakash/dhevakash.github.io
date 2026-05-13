@@ -5,5 +5,26 @@
     "title": "temp_website",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hi! I’m Dhevakash, a student exploring technology, design, and programming.\nI enjoy: - Building projects - Learning machine learning - Designing websites - Exploring creative tech ideas\n\n\n\n\nPython\nHTML & CSS\nQuarto\nGitHub\nBasic Data Analysis\n\n\n\n\n\n\nEducational game development\nMusic & piano\nAI and machine learning\nWeb design"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Me",
+    "section": "",
+    "text": "Python\nHTML & CSS\nQuarto\nGitHub\nBasic Data Analysis"
+  },
+  {
+    "objectID": "about.html#interests",
+    "href": "about.html#interests",
+    "title": "About Me",
+    "section": "",
+    "text": "Educational game development\nMusic & piano\nAI and machine learning\nWeb design"
   }
 ]
